@@ -10,9 +10,9 @@ import { navigationLinks } from "../data/navigation";
 const Footer = ({
     companyName = "Advanced Air Parts Pty Ltd",
     address = "Guildford, NSW 2161, Australia",
-    abn = "ABN: [Enter verified ABN]",
-    phone = "+61XXXXXXXXX",
-    email = "[Business email]",
+    abn = "ABN: 01234567891",
+    phone = "+61123456789",
+    email = "airvault@gmail.com",
 }) => {
     return (
         <footer className="bg-slate-950 text-slate-300">

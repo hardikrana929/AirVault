@@ -1,6 +1,7 @@
 import Button from "../components/Button";
-
+import { useNavigate } from "react-router-dom";
 const Home = () => {
+    const navigate = useNavigate();
     return (
         <section className="mx-auto max-w-7xl px-4 py-20 text-center sm:px-6">
             <p className="mb-4 font-semibold text-blue-700">
@@ -16,14 +17,15 @@ const Home = () => {
                 industrial HVAC spare parts.
             </p>
 
-            <div className="mt-8">
+            <div className="m-8">
                 <Button
                     label="Explore Products"
                     onClick={() => {
-                        window.location.href = "/products";
+                        navigate("/products");
                     }}
                 />
             </div>
+
         </section>
     );
 };
